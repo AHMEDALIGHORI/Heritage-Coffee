@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Order Confirmed - Vintage Brews</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Fonts: Newsreader and Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Theme Config -->
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f2b90d",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#221e10",
+                        "paper-dark": "#2a261c", // Custom darker shade for the card
+                        "paper-border": "#3e3828",
+                    },
+                    fontFamily: {
+                        "display": ["Newsreader", "serif"],
+                        "sans": ["Noto Sans", "sans-serif"],
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for a cleaner look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #221e10; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #3e3828; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #f2b90d; 
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-gray-900 dark:text-gray-100 font-display antialiased min-h-screen flex flex-col">
+<!-- Top Navigation -->
+<nav class="w-full border-b border-paper-border bg-background-dark/95 backdrop-blur-md sticky top-0 z-50">
+<div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+<div class="flex items-center gap-3 text-primary">
+<span class="material-symbols-outlined text-3xl">coffee_maker</span>
+<h1 class="text-white text-2xl font-bold tracking-tight italic">Vintage Brews</h1>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-gray-300 hover:text-primary transition-colors text-sm font-medium uppercase tracking-wider" href="#">Shop</a>
+<a class="text-gray-300 hover:text-primary transition-colors text-sm font-medium uppercase tracking-wider" href="#">Subscriptions</a>
+<a class="text-gray-300 hover:text-primary transition-colors text-sm font-medium uppercase tracking-wider" href="#">Brew Guides</a>
+<a class="text-gray-300 hover:text-primary transition-colors text-sm font-medium uppercase tracking-wider" href="#">Our Story</a>
+</div>
+<div class="flex items-center gap-3">
+<button class="flex items-center justify-center p-2 rounded-lg text-gray-300 hover:text-white hover:bg-white/5 transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="flex items-center justify-center p-2 rounded-lg text-gray-300 hover:text-white hover:bg-white/5 transition-colors relative">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="absolute top-1 right-1 h-2 w-2 rounded-full bg-primary"></span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow flex flex-col items-center justify-center py-12 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+<!-- Decorative Background Elements -->
+<div class="absolute top-0 left-0 w-full h-full opacity-5 pointer-events-none z-0" style="background-image: radial-gradient(#f2b90d 1px, transparent 1px); background-size: 32px 32px;"></div>
+<div class="relative z-10 w-full max-w-4xl flex flex-col items-center gap-10">
+<!-- Hero Message -->
+<div class="text-center space-y-4 animate-fade-in-up">
+<div class="inline-flex items-center justify-center h-16 w-16 rounded-full bg-primary/10 text-primary mb-4 border border-primary/20">
+<span class="material-symbols-outlined text-4xl">check_circle</span>
+</div>
+<h2 class="text-5xl md:text-6xl font-display font-medium text-white tracking-tight italic">
+                    Thank you for your order
+                </h2>
+<p class="text-xl text-gray-400 font-light max-w-2xl mx-auto">
+                    Your exceptional brew is being carefully prepared by our master roasters.
+                </p>
+</div>
+<!-- Order Confirmation Card -->
+<div class="w-full bg-paper-dark border border-paper-border rounded-xl shadow-2xl overflow-hidden relative">
+<!-- Top Gold Accent Line -->
+<div class="h-1 w-full bg-gradient-to-r from-transparent via-primary to-transparent opacity-80"></div>
+<div class="p-8 md:p-10 grid grid-cols-1 lg:grid-cols-3 gap-10">
+<!-- Left Column: Order Details & Items -->
+<div class="lg:col-span-2 space-y-8">
+<div class="flex items-start justify-between border-b border-paper-border pb-6">
+<div>
+<p class="text-sm text-primary uppercase tracking-wider font-semibold mb-1">Order Number</p>
+<p class="text-2xl text-white font-serif">#9204</p>
+</div>
+<div class="text-right">
+<p class="text-sm text-gray-400 mb-1">Date</p>
+<p class="text-white">October 21, 2023</p>
+</div>
+</div>
+<!-- Items List -->
+<div class="space-y-6">
+<!-- Item 1 -->
+<div class="flex gap-4">
+<div class="h-20 w-20 flex-shrink-0 overflow-hidden rounded-lg bg-black border border-paper-border">
+<img alt="Bag of whole coffee beans" class="h-full w-full object-cover opacity-90" data-alt="Bag of whole coffee beans" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5AfSpcOxX3-hoMVResxoN-mbAGYfPW38M8ewpTZmlG9rHkI4S-GLYUHVhiU3PvSqNTdZc8oEOytpylo4l0h-0IwjZ6e1LNfIIH4xoBrBeOFyLJIBKFvPnikkV8kO9rO4Wd-ljbiKMNo4b5NVxHyA9vB-bTW1IJd_w8N7n5uiaNWNDFhdgMZdpWZ75p68S8HSmr2Hw-1o6iurZAMmprLx1kGwWgYzCwm2MF3T2idCCIzoByY2GoHr5Yjhu1TxvMFsxARZ3hWAMeEQ"/>
+</div>
+<div class="flex flex-1 flex-col justify-center">
+<div class="flex justify-between">
+<h3 class="text-lg font-medium text-white">Ethiopian Yirgacheffe (Whole Bean)</h3>
+<p class="text-white font-medium">$42.00</p>
+</div>
+<p class="text-gray-400 text-sm mt-1">Light Roast • Floral &amp; Citrus Notes</p>
+<p class="text-gray-500 text-sm mt-1">Qty: 2</p>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex gap-4">
+<div class="h-20 w-20 flex-shrink-0 overflow-hidden rounded-lg bg-black border border-paper-border">
+<img alt="Ceramic coffee dripper pouring coffee" class="h-full w-full object-cover opacity-90" data-alt="Ceramic coffee dripper pouring coffee" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaKn71Ye_WTn2ulEuYv7sN4roSwo_4KdWSM80G_OJUe4JEfuMBmTmL3x126FD-xSU6RSzncrqNmiUZlt_nprg3WNsieEJyrAYKiPX7kxz-Bx3E2-34dLM0ACKL04jbmvbRNGXH1HoE3MHuF8NaqC0alsYpncP999K-Hia26sjg9IsUUVKfz0oH-PN7_-fMqHKCtaKbXhVhZbR43_0t1XThHeFoeigIUp1LRJu49TZhEMjxHFxBwsXHlIKZ02dcKHb2iY6SJh2DiuY"/>
+</div>
+<div class="flex flex-1 flex-col justify-center">
+<div class="flex justify-between">
+<h3 class="text-lg font-medium text-white">V60 Ceramic Dripper</h3>
+<p class="text-white font-medium">$22.50</p>
+</div>
+<p class="text-gray-400 text-sm mt-1">Matte Black • Size 02</p>
+<p class="text-gray-500 text-sm mt-1">Qty: 1</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Shipping & Summary -->
+<div class="lg:col-span-1 flex flex-col gap-8 lg:border-l lg:border-paper-border lg:pl-10">
+<!-- Shipping Info -->
+<div>
+<h4 class="text-sm text-primary uppercase tracking-wider font-semibold mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-lg">local_shipping</span> 
+                                Shipping Details
+                            </h4>
+<div class="space-y-4">
+<div>
+<p class="text-gray-400 text-sm mb-1">Delivery Address</p>
+<p class="text-white text-sm leading-relaxed">
+                                        Alex Morgan<br/>
+                                        1242 Coffee Lane, Suite 4B<br/>
+                                        Seattle, WA 98101
+                                    </p>
+</div>
+<div>
+<p class="text-gray-400 text-sm mb-1">Estimated Arrival</p>
+<p class="text-white text-sm font-medium">Oct 24 - Oct 26</p>
+</div>
+</div>
+</div>
+<!-- Cost Summary -->
+<div class="bg-black/20 p-6 rounded-lg border border-white/5 mt-auto">
+<div class="space-y-3 border-b border-white/10 pb-4 mb-4">
+<div class="flex justify-between text-sm">
+<span class="text-gray-400">Subtotal</span>
+<span class="text-gray-200">$64.50</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-gray-400">Shipping</span>
+<span class="text-gray-200">$5.00</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-gray-400">Tax</span>
+<span class="text-gray-200">$4.20</span>
+</div>
+</div>
+<div class="flex justify-between items-baseline">
+<span class="text-white font-medium">Total</span>
+<span class="text-2xl text-primary font-bold font-serif">$73.70</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card Footer Graphic -->
+<div class="h-24 w-full bg-cover bg-center opacity-20 mix-blend-overlay pointer-events-none absolute bottom-0 left-0" data-alt="Abstract coffee foam texture" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBXCGOlXwlDgueS8FPVsZfc52-7DW4NEpn5Gc9bQiwKzs4KE0lWkVrMuAsQqfESCHSI1YPfbZJkI8iZFCFsev3s-r5u0MHfKrbAiZ4o-XqxIp27In0XiVTubhzILsiTmb0tGDEFRLWqJpZ9-KCXrRkQzFGP2HJimP_D4g10yEAt2LdxP_aOcZOx0DZPZyCFbfwK4z_mTsl0N1GctXUCZINklsLa-H3A-WcNoBXVKIRYuICzZQDRlb86s-03LQeRYZ6ouWwu-9sba5Y');">
+</div>
+</div>
+<!-- Actions -->
+<div class="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto pt-4">
+<button class="w-full sm:w-auto px-8 py-3.5 bg-primary hover:bg-yellow-500 text-background-dark font-bold text-sm tracking-wide uppercase rounded transition-all duration-300 flex items-center justify-center gap-2 shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined">menu_book</span>
+                    Explore Brewing Guide
+                </button>
+<button class="w-full sm:w-auto px-8 py-3.5 bg-transparent border border-gray-600 hover:border-primary hover:text-primary text-gray-300 font-medium text-sm tracking-wide uppercase rounded transition-all duration-300 flex items-center justify-center gap-2">
+                    Return to Home
+                </button>
+</div>
+<p class="text-sm text-gray-500 mt-4">Need help? <a class="text-primary hover:underline" href="#">Contact Support</a></p>
+</div>
+</main>
+<!-- Simple Footer -->
+<footer class="bg-background-dark border-t border-paper-border py-8">
+<div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-gray-500 text-sm font-sans">© 2023 Vintage Brews. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="text-gray-500 hover:text-primary transition-colors text-xl" href="#">
+<svg aria-hidden="true" class="h-5 w-5" fill="currentColor" viewbox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></svg>
+</a>
+<a class="text-gray-500 hover:text-primary transition-colors text-xl" href="#">
+<svg aria-hidden="true" class="h-5 w-5" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path></svg>
+</a>
+<a class="text-gray-500 hover:text-primary transition-colors text-xl" href="#">
+<svg aria-hidden="true" class="h-5 w-5" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2c5.514 0 10 4.486 10 10s-4.486 10-10 10-10-4.486-10-10 4.486-10 10-10zm0-2C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm0 6c-3.314 0-6 2.686-6 6s2.686 6 6 6 6-2.686 6-6-2.686-6-6-6zm0 10c-2.209 0-4-1.791-4-4s1.791-4 4-4 4 1.791 4 4-1.791 4-4 4z"></path></svg>
+</a>
+</div>
+</div>
+</footer>
+</body></html>

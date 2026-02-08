@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Our Craft &amp; Heritage - Heritage Coffee Co.</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#cf1736",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#1a1515", // Adjusted to be slightly warmer/richer as requested
+                        "paper": "#231e1e",
+                        "sepia-overlay": "rgba(66, 48, 30, 0.4)",
+                    },
+                    fontFamily: {
+                        "display": ["Newsreader", "serif"],
+                        "sans": ["Newsreader", "serif"] // Forcing serif everywhere for this specific vintage feel
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px"},
+                    backgroundImage: {
+                        'grain': "url('data:image/svg+xml,%3Csvg viewBox=%220 0 200 200%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noiseFilter%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.65%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noiseFilter)%22 opacity=%220.05%22/%3E%3C/svg%3E')",
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1a1515; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #38292b; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #cf1736; 
+        }
+        
+        .sepia-filter {
+            filter: sepia(0.6) contrast(1.1) brightness(0.9);
+            transition: filter 0.5s ease;
+        }
+        .sepia-filter:hover {
+            filter: sepia(0.3) contrast(1.1) brightness(1);
+        }
+
+        .drop-cap::first-letter {
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: #cf1736;
+            float: left;
+            line-height: 0.8;
+            padding-right: 0.5rem;
+            padding-top: 0.1rem;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display antialiased overflow-x-hidden">
+<!-- Subtle Grain Overlay -->
+<div class="fixed inset-0 pointer-events-none z-50 bg-grain opacity-20 mix-blend-overlay"></div>
+<div class="relative flex min-h-screen w-full flex-col group/design-root">
+<!-- Navigation -->
+<header class="sticky top-0 z-40 w-full backdrop-blur-md bg-background-dark/80 border-b border-[#38292b]">
+<div class="layout-container flex h-full grow flex-col max-w-[1440px] mx-auto">
+<div class="flex items-center justify-between whitespace-nowrap px-6 lg:px-10 py-4">
+<div class="flex items-center gap-4 text-white">
+<div class="size-6 text-primary">
+<span class="material-symbols-outlined">coffee</span>
+</div>
+<h2 class="text-white text-xl font-bold leading-tight tracking-tight italic">Heritage Coffee Co.</h2>
+</div>
+<div class="hidden lg:flex flex-1 justify-center gap-8">
+<nav class="flex items-center gap-8">
+<a class="text-white/80 hover:text-primary transition-colors text-base font-medium leading-normal" href="#">Shop</a>
+<a class="text-white/80 hover:text-primary transition-colors text-base font-medium leading-normal" href="#">Subscription</a>
+<a class="text-white/80 hover:text-primary transition-colors text-base font-medium leading-normal" href="#">Wholesale</a>
+<a class="text-white text-base font-bold italic leading-normal border-b border-primary" href="#">Journal</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<a class="text-white/80 hover:text-white text-sm font-medium leading-normal hidden sm:block" href="#">Login</a>
+<button class="flex cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-6 bg-primary hover:bg-red-700 transition-colors text-white text-sm font-bold leading-normal tracking-wide shadow-lg shadow-red-900/20">
+<span>Cart (0)</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content Layout -->
+<main class="flex flex-col lg:flex-row flex-1">
+<!-- Sticky Image / Left Panel -->
+<aside class="relative h-[50vh] lg:h-[calc(100vh-73px)] lg:w-5/12 lg:sticky lg:top-[73px] overflow-hidden border-b lg:border-b-0 lg:border-r border-[#38292b]">
+<div class="absolute inset-0 bg-cover bg-center sepia-filter scale-105" data-alt="Close up of coffee beans in a vintage grinder" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBcLudXf08j_Sl_EHxckF7pd6NQYzjXpjiGSRPVw4d8jPmS2pMoSpjEfN1FPtulEv5vXWKazRXuP19M2kJrqZsBpUQJhvWcWaFw0rZUPuZxFwQkK9SGISDJI3SmmDFlttpq-eiS4InpDS2Kn69VnBqY0iVG8ZJsQ-c3ZM-41ho-keoGA3M7J_9Uf6UNleRHN1YkrVVsTtEtguefFr5xyxmWI5wbWYYxgI25avXjoJz6sF7eRyFAammP_bgQKs6DaIAg0zUvN0nnFec');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent lg:bg-gradient-to-r lg:from-transparent lg:to-background-dark/80"></div>
+<div class="absolute bottom-8 left-8 right-8 text-white z-10">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-primary/30 bg-black/40 backdrop-blur-sm mb-4">
+<span class="material-symbols-outlined text-primary text-sm">history_edu</span>
+<span class="text-xs font-medium tracking-widest uppercase">Archival Footage</span>
+</div>
+<h2 class="text-4xl lg:text-5xl font-bold italic leading-none mb-2">The Art of<br/>Patience</h2>
+<p class="text-white/70 text-sm max-w-md font-sans">Photographed in 1928, Sierra Maestra.</p>
+</div>
+</aside>
+<!-- Scrollable Text / Right Panel -->
+<section class="flex-1 bg-background-dark relative">
+<div class="max-w-2xl mx-auto px-6 py-16 lg:py-24 flex flex-col gap-24">
+<!-- Intro Section -->
+<article class="relative">
+<div class="absolute -left-4 lg:-left-12 top-0 h-full w-[1px] bg-gradient-to-b from-primary/0 via-primary/50 to-primary/0"></div>
+<span class="absolute -left-[21px] lg:-left-[53px] top-0 flex items-center justify-center size-3 rounded-full bg-primary ring-4 ring-background-dark"></span>
+<div class="flex flex-col gap-6">
+<span class="text-primary font-bold tracking-widest uppercase text-xs">Est. 1924</span>
+<h1 class="text-5xl lg:text-7xl font-display italic font-medium text-white leading-[0.9]">
+                                From Soil <br/>to Soul
+                            </h1>
+<div class="prose prose-invert prose-lg text-white/80 font-display">
+<p class="drop-cap text-lg leading-relaxed">
+                                    Our journey began on the misty slopes of the Sierra Maestra, where three generations have cultivated more than just coffee—we cultivate a legacy. In an era obsessed with speed, we chose to slow down.
+                                </p>
+<p class="text-lg leading-relaxed mt-4">
+                                    Every bean tells the story of the soil it grew in, the hands that picked it, and the fire that transformed it. We believe that true quality cannot be rushed, automated, or compromised.
+                                </p>
+</div>
+</div>
+</article>
+<!-- Image Breaker 1 -->
+<div class="w-full aspect-[16/9] rounded-lg overflow-hidden relative group border border-[#38292b] shadow-2xl">
+<div class="absolute inset-0 bg-cover bg-center sepia-filter transition-transform duration-700 group-hover:scale-105" data-alt="Hands holding fresh coffee cherries" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB6hbX8yU4vkZ9kT8fZcKEIq4Tyda5CmXxzyL-RcnrZST8ZBPNURXqpvtq-KdUUB7k_S47GhSoAJtZjtj28mNuWNxi7JJex6WpNbY6MC3HPl36hZ96F-NnNPdrLrO5Bny0PmVLgd1EV6FkGX4wH0XVPzEsMvr07bhx_mapEtlMZiE2G72vr-ymSEXxzZnLnKENtXnZv5cRJauZSL4EyfdkgUTFNPvi9hpKe1Nt0pKNoSq4zrf6PXLyEIqVuVY0r84o_pcIF0Ax3CLk');"></div>
+<div class="absolute bottom-4 right-4 bg-black/60 backdrop-blur-md px-3 py-1 rounded text-xs text-white/90 border border-white/10">
+                            Fig 1. The First Harvest
+                        </div>
+</div>
+<!-- The Roast Section -->
+<article class="relative">
+<div class="absolute -left-4 lg:-left-12 top-0 h-full w-[1px] bg-gradient-to-b from-primary/0 via-primary/50 to-primary/0"></div>
+<span class="absolute -left-[21px] lg:-left-[53px] top-24 flex items-center justify-center size-3 rounded-full bg-[#38292b] ring-4 ring-background-dark"></span>
+<div class="flex flex-col gap-8">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">local_fire_department</span>
+<h2 class="text-4xl font-display italic text-white">Preserving the Craft</h2>
+</div>
+<div class="bg-paper border border-[#38292b] p-8 rounded-xl relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-9xl text-white">coffee_maker</span>
+</div>
+<h3 class="text-xl font-bold text-white mb-4">The Roasting Decree</h3>
+<p class="text-white/70 italic mb-6">"We roast by sight, sound, and smell, honoring methods passed down through a century of artisan roasters."</p>
+<ul class="space-y-4">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-sm mt-1">check_circle</span>
+<span class="text-white/80">Small batch roasting (15kg max)</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-sm mt-1">check_circle</span>
+<span class="text-white/80">Sensory analysis, no automation</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-sm mt-1">check_circle</span>
+<span class="text-white/80">Daily cupping for quality assurance</span>
+</li>
+</ul>
+</div>
+<p class="text-lg leading-relaxed text-white/80">
+                                In an age of automation, we choose intuition. The crack of the bean, the shift in aroma from grassy to toasted bread—these are the indicators our master roasters rely on. It is an imperfect art, pursued with perfect dedication.
+                            </p>
+</div>
+</article>
+<!-- Quote Break -->
+<div class="py-12 flex justify-center">
+<div class="text-center max-w-lg relative">
+<span class="material-symbols-outlined text-primary/20 text-6xl absolute -top-8 -left-8 rotate-12">format_quote</span>
+<p class="text-2xl lg:text-3xl font-serif italic text-white leading-tight">
+                                "Coffee is not a beverage. It is a moment of pause, a ritual of connection, and a bridge to the past."
+                            </p>
+<div class="mt-6 flex items-center justify-center gap-3">
+<div class="h-[1px] w-12 bg-primary"></div>
+<span class="text-sm font-bold uppercase tracking-widest text-white/60">Elena Valdes, Founder</span>
+<div class="h-[1px] w-12 bg-primary"></div>
+</div>
+</div>
+</div>
+<!-- Sustainability Section -->
+<article class="relative pb-12">
+<div class="absolute -left-4 lg:-left-12 top-0 h-32 w-[1px] bg-gradient-to-b from-primary/50 to-primary/0"></div>
+<span class="absolute -left-[21px] lg:-left-[53px] top-0 flex items-center justify-center size-3 rounded-full bg-[#38292b] ring-4 ring-background-dark"></span>
+<div class="flex flex-col gap-6">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">forest</span>
+<h2 class="text-4xl font-display italic text-white">Stewardship of the Land</h2>
+</div>
+<p class="text-lg leading-relaxed text-white/80">
+                                We do not inherit the earth from our ancestors; we borrow it from our children. Our shade-grown methods preserve the biodiversity of the cloud forest, ensuring that the songbirds return year after year, just as we do.
+                            </p>
+<!-- Badges Grid -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-4">
+<div class="flex flex-col items-center gap-2 p-4 rounded-lg bg-white/5 border border-white/10 hover:border-primary/50 transition-colors group cursor-pointer">
+<span class="material-symbols-outlined text-white/60 group-hover:text-primary transition-colors">eco</span>
+<span class="text-xs text-center font-bold text-white/80">Organic</span>
+</div>
+<div class="flex flex-col items-center gap-2 p-4 rounded-lg bg-white/5 border border-white/10 hover:border-primary/50 transition-colors group cursor-pointer">
+<span class="material-symbols-outlined text-white/60 group-hover:text-primary transition-colors">handshake</span>
+<span class="text-xs text-center font-bold text-white/80">Fair Trade</span>
+</div>
+<div class="flex flex-col items-center gap-2 p-4 rounded-lg bg-white/5 border border-white/10 hover:border-primary/50 transition-colors group cursor-pointer">
+<span class="material-symbols-outlined text-white/60 group-hover:text-primary transition-colors">water_drop</span>
+<span class="text-xs text-center font-bold text-white/80">Water Smart</span>
+</div>
+<div class="flex flex-col items-center gap-2 p-4 rounded-lg bg-white/5 border border-white/10 hover:border-primary/50 transition-colors group cursor-pointer">
+<span class="material-symbols-outlined text-white/60 group-hover:text-primary transition-colors">verified</span>
+<span class="text-xs text-center font-bold text-white/80">Certified</span>
+</div>
+</div>
+</div>
+</article>
+<!-- CTA Footer Card -->
+<div class="mt-8 border-t border-[#38292b] pt-16">
+<div class="bg-[#231e1e] border border-[#38292b] rounded-2xl p-8 lg:p-12 flex flex-col items-center text-center gap-6 shadow-2xl relative overflow-hidden group">
+<!-- Background decoration -->
+<div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5"></div>
+<div class="absolute -top-12 -right-12 w-32 h-32 bg-primary/20 blur-3xl rounded-full group-hover:bg-primary/30 transition-all"></div>
+<span class="text-primary font-bold tracking-[0.2em] uppercase text-xs z-10">An Invitation</span>
+<h2 class="text-3xl lg:text-5xl font-display italic text-white z-10">Taste the History</h2>
+<p class="text-white/60 max-w-md z-10">Experience the flavor profile that has been perfected over 100 years. Join our subscription or order a tasting flight today.</p>
+<div class="flex flex-col sm:flex-row gap-4 w-full justify-center z-10 mt-4">
+<button class="flex items-center justify-center gap-2 h-12 px-8 bg-primary hover:bg-red-700 text-white rounded-lg font-bold tracking-wide transition-all shadow-lg shadow-red-900/30 transform hover:-translate-y-1">
+<span>Shop Coffees</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+<button class="flex items-center justify-center gap-2 h-12 px-8 bg-transparent border border-white/20 hover:border-white text-white rounded-lg font-bold tracking-wide transition-all">
+<span>View Journal</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Footer Simple -->
+<footer class="flex flex-col sm:flex-row justify-between items-center text-white/40 text-sm gap-4 pt-8 pb-4 border-t border-white/5">
+<p>© 1924-2023 Heritage Coffee Co.</p>
+<div class="flex gap-6">
+<a class="hover:text-primary" href="#">Instagram</a>
+<a class="hover:text-primary" href="#">Twitter</a>
+<a class="hover:text-primary" href="#">Email</a>
+</div>
+</footer>
+</div>
+</section>
+</main>
+</div>
+</body></html>

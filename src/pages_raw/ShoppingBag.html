@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Shopping Bag Drawer - Vintage Coffee Co.</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#f2b90d",
+              "background-light": "#f8f8f5",
+              "background-dark": "#221e10",
+              "coffee-brown": "#4a3b32",
+              "paper-texture": "#fdfbf7",
+            },
+            fontFamily: {
+              "display": ["Newsreader", "serif"],
+              "body": ["Noto Sans", "sans-serif"],
+            },
+            backgroundImage: {
+              'paper-pattern': "url('data:image/svg+xml,%3Csvg width=\\'100\\' height=\\'100\\' viewBox=\\'0 0 100 100\\' xmlns=\\'http://www.w3.org/2000/svg\\'%3E%3Cfilter id=\\'noise\\'%3E%3CfeTurbulence type=\\'fractalNoise\\' baseFrequency=\\'0.8\\' numOctaves=\\'4\\' stitchTiles=\\'stitch\\'/%3E%3C/filter%3E%3Crect width=\\'100\\' height=\\'100\\' filter=\\'url(%23noise)\\' opacity=\\'0.08\\'/%3E%3C/svg%3E')",
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        /* Custom scrollbar for a cleaner look */
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background-color: #d1d5db;
+            border-radius: 20px;
+        }
+        .dark .custom-scrollbar::-webkit-scrollbar-thumb {
+            background-color: #4b5563;
+        }
+        
+        /* Subtle entrance animation */
+        @keyframes slideIn {
+            from { transform: translateX(100%); }
+            to { transform: translateX(0); }
+        }
+        .animate-slide-in {
+            animation: slideIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.3s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="font-display bg-gray-100 dark:bg-gray-900 h-screen overflow-hidden flex items-center justify-center">
+<!-- Main Page Mock Content (Blurred Background) -->
+<div class="fixed inset-0 w-full h-full bg-[url('https://images.unsplash.com/photo-1497935586351-b67a49e012bf?q=80&amp;w=2071&amp;auto=format&amp;fit=crop')] bg-cover bg-center" data-alt="Cozy coffee shop interior with warm lighting">
+<div class="absolute inset-0 bg-background-light/80 dark:bg-background-dark/90 backdrop-blur-sm"></div>
+<!-- Mock Header behind overlay -->
+<header class="relative flex items-center justify-between px-10 py-5 border-b border-[#e5e7eb] dark:border-[#374151]">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-3xl text-[#4a3b32] dark:text-[#f2b90d]">coffee</span>
+<h1 class="text-2xl font-bold text-[#181611] dark:text-white">Vintage Coffee Co.</h1>
+</div>
+</header>
+</div>
+<!-- Overlay Backdrop -->
+<div class="fixed inset-0 bg-black/40 backdrop-blur-sm z-40 animate-fade-in"></div>
+<!-- Shopping Bag Drawer -->
+<aside class="fixed top-0 right-0 h-full w-full max-w-[480px] bg-background-light dark:bg-background-dark shadow-2xl z-50 flex flex-col animate-slide-in border-l border-[#e5e5e0] dark:border-[#332f25]">
+<!-- Decorative texture overlay -->
+<div class="absolute inset-0 bg-paper-pattern pointer-events-none mix-blend-multiply dark:mix-blend-overlay opacity-50 z-0"></div>
+<!-- Header -->
+<div class="relative z-10 flex items-center justify-between px-6 py-5 border-b border-[#e5e5e0] dark:border-[#332f25] bg-background-light/95 dark:bg-background-dark/95 backdrop-blur">
+<h2 class="text-2xl font-bold text-[#181611] dark:text-white italic tracking-tight">Your Selection <span class="not-italic text-lg font-normal text-[#8a8060] ml-2">(3 items)</span></h2>
+<button class="group p-2 rounded-full hover:bg-[#f0eee6] dark:hover:bg-[#2a261a] transition-colors duration-200">
+<span class="material-symbols-outlined text-[#181611] dark:text-white group-hover:rotate-90 transition-transform duration-300">close</span>
+</button>
+</div>
+<!-- Scrollable Content -->
+<div class="relative z-10 flex-1 overflow-y-auto custom-scrollbar p-6 space-y-6">
+<!-- Item 1 -->
+<div class="flex gap-4 group">
+<div class="shrink-0 relative">
+<div class="w-24 h-24 rounded-lg bg-cover bg-center shadow-sm border border-[#e5e5e0] dark:border-[#332f25]" data-alt="Close up of roasted coffee beans texture" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCQ25_Ry-5BVGmbyIqOp0uE2DKiPEkNbWV-4v_yy68a1Cjrsvz-K9XrQUUS1cTHmN3b45P_XtarGoekbjlVikbh4QKm5b08sMmx34am39NCb0kubirwWHV_6uzaKejTXY1XJAOwvYHP7gG2NblWdbDqLYdXdXNPcRcVDENoxwxCzOGjEC4HZBiAMEWyJNIt4xXh3ewQs6-YEUxBfONH7Vt8gyduZYG-N21FB60rsL2dueBVNA50NVg1IE5OrroOgGXAAU1iAt1PUDs');"></div>
+</div>
+<div class="flex flex-col flex-1 justify-between py-0.5">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="text-[#181611] dark:text-[#f8f8f5] text-lg font-bold leading-tight group-hover:text-primary transition-colors">Ethiopian Yirgacheffe - Vintage Harvest</h3>
+<p class="text-[#181611] dark:text-[#f8f8f5] font-semibold text-lg ml-2">$24.00</p>
+</div>
+<p class="text-[#8a8060] dark:text-[#a19980] text-sm mt-1">Whole Bean, 250g</p>
+</div>
+<div class="flex items-center justify-between mt-3">
+<div class="flex items-center border border-[#dcdad5] dark:border-[#4a4538] rounded-md bg-white dark:bg-[#2a261a]">
+<button class="px-2.5 py-1 hover:text-primary transition-colors disabled:opacity-50">
+<span class="material-symbols-outlined text-lg align-middle">remove</span>
+</button>
+<span class="w-8 text-center text-sm font-medium text-[#181611] dark:text-white">1</span>
+<button class="px-2.5 py-1 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-lg align-middle">add</span>
+</button>
+</div>
+<button class="text-xs font-medium text-[#8a8060] hover:text-red-500 dark:hover:text-red-400 underline decoration-dotted underline-offset-4 transition-colors">Remove</button>
+</div>
+</div>
+</div>
+<div class="h-px w-full bg-[#f0eee6] dark:bg-[#2a261a]"></div>
+<!-- Item 2 -->
+<div class="flex gap-4 group">
+<div class="shrink-0 relative">
+<div class="w-24 h-24 rounded-lg bg-cover bg-center shadow-sm border border-[#e5e5e0] dark:border-[#332f25]" data-alt="Dark roasted espresso coffee beans pile" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAKKDixduGrGpXPm4PAjjKItS7J6Ig-rUjfSVXJeeY6KonKQ9Am-lOEsWI2rVL8v1RPkpSjod_xEDeg1BZRVJEa0vFHhp7l7xcm2yb2h8Yz3DOAv2-vMZ8MjDUzknsz0ixpgUFmu8b4w2aEtvM5aERa7EXb3naTirIaPK_YKGqDVjpFztNDL-MK-2d4SZWetzbxdcZBl7FAE-qmKoQbGv5bjaZGr5jtlLbCHxKpPk1ETu8_2oVKPhLb86QOlxAjaqYFLARf7GvNmc4');"></div>
+</div>
+<div class="flex flex-col flex-1 justify-between py-0.5">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="text-[#181611] dark:text-[#f8f8f5] text-lg font-bold leading-tight group-hover:text-primary transition-colors">Italian Espresso Roast</h3>
+<p class="text-[#181611] dark:text-[#f8f8f5] font-semibold text-lg ml-2">$37.00</p>
+</div>
+<p class="text-[#8a8060] dark:text-[#a19980] text-sm mt-1">Ground for Espresso, 500g</p>
+</div>
+<div class="flex items-center justify-between mt-3">
+<div class="flex items-center border border-[#dcdad5] dark:border-[#4a4538] rounded-md bg-white dark:bg-[#2a261a]">
+<button class="px-2.5 py-1 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-lg align-middle">remove</span>
+</button>
+<span class="w-8 text-center text-sm font-medium text-[#181611] dark:text-white">2</span>
+<button class="px-2.5 py-1 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-lg align-middle">add</span>
+</button>
+</div>
+<button class="text-xs font-medium text-[#8a8060] hover:text-red-500 dark:hover:text-red-400 underline decoration-dotted underline-offset-4 transition-colors">Remove</button>
+</div>
+</div>
+</div>
+<div class="h-px w-full bg-[#f0eee6] dark:bg-[#2a261a]"></div>
+<!-- Item 3 -->
+<div class="flex gap-4 group">
+<div class="shrink-0 relative">
+<div class="w-24 h-24 rounded-lg bg-cover bg-center shadow-sm border border-[#e5e5e0] dark:border-[#332f25]" data-alt="Latte art in a ceramic cup" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDF8d8haeqnCkHoqzkosUoguza24HpZsb53JnRRLcQjVYGNZkMAFGh5DXVNTNx5G9a1WqeeQd9wgyv5Ktl2HycDeLCqR8LWz0j6eYKykEssXsDHlTBnTBbeq-fhzPkvIm-4HnWj_uJ7OIW2C-c_DTnpWrGpq60f8m6aOGui4JKcdwVOMnXc646fshv2efT689m0qSC63wetzBdQyHLG3XBKF4X80LOXTAjcUnrZ1TaMV6OoqjuCHVzjNayNUghCo9dhE9UlBFCChqQ');"></div>
+</div>
+<div class="flex flex-col flex-1 justify-between py-0.5">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="text-[#181611] dark:text-[#f8f8f5] text-lg font-bold leading-tight group-hover:text-primary transition-colors">Ceramic Pour-over Set</h3>
+<p class="text-[#181611] dark:text-[#f8f8f5] font-semibold text-lg ml-2">$42.00</p>
+</div>
+<p class="text-[#8a8060] dark:text-[#a19980] text-sm mt-1">Matte White, V60 Style</p>
+</div>
+<div class="flex items-center justify-between mt-3">
+<div class="flex items-center border border-[#dcdad5] dark:border-[#4a4538] rounded-md bg-white dark:bg-[#2a261a]">
+<button class="px-2.5 py-1 hover:text-primary transition-colors disabled:opacity-50">
+<span class="material-symbols-outlined text-lg align-middle">remove</span>
+</button>
+<span class="w-8 text-center text-sm font-medium text-[#181611] dark:text-white">1</span>
+<button class="px-2.5 py-1 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-lg align-middle">add</span>
+</button>
+</div>
+<button class="text-xs font-medium text-[#8a8060] hover:text-red-500 dark:hover:text-red-400 underline decoration-dotted underline-offset-4 transition-colors">Remove</button>
+</div>
+</div>
+</div>
+<!-- Recommendations Section -->
+<div class="pt-6">
+<h4 class="text-sm font-bold uppercase tracking-wider text-[#8a8060] mb-4 border-b border-[#f0eee6] dark:border-[#2a261a] pb-2">You might also like</h4>
+<div class="flex gap-3 overflow-x-auto pb-2 scrollbar-hide">
+<div class="min-w-[140px] p-3 rounded-lg bg-white dark:bg-[#2a261a] border border-[#f0eee6] dark:border-[#332f25] hover:border-primary/50 transition-colors cursor-pointer">
+<div class="w-full aspect-square bg-cover bg-center rounded mb-2" data-alt="Bag of coffee beans on wooden table" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBRnQZqcZEQIb5s12yjuS3VRfju0AysqkbUfKQLdLSgzqhYxL6ntcelswJyneEOYrhIZIfdEZHy3PxNXD8zwRV7_l5m5MFRuahR0Ip3o_J3XnxParrikNbbFDNvdV0AzOfu3x409tw3gfIDrmG18hkqVz__rSnYWot4Z9Jwj7_ejkcvf2CN0CxCDYo_jACELk85bq6o-3xulXy2FSyyFguilRmraPhDDIBwOu_l6Fj8xVqRJbVsuKWK-McSElu3emnaKoFuzMVT8-Y');"></div>
+<p class="text-sm font-bold text-[#181611] dark:text-white truncate">French Roast</p>
+<p class="text-xs text-[#8a8060]">$19.00</p>
+<button class="mt-2 w-full text-xs font-bold text-primary uppercase tracking-wide border border-primary/30 rounded py-1 hover:bg-primary hover:text-[#181611] transition-colors">Add</button>
+</div>
+<div class="min-w-[140px] p-3 rounded-lg bg-white dark:bg-[#2a261a] border border-[#f0eee6] dark:border-[#332f25] hover:border-primary/50 transition-colors cursor-pointer">
+<div class="w-full aspect-square bg-cover bg-center rounded mb-2" data-alt="Glass bottle of cold brew coffee" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDwbn1SpygUZAhl0xZP3LTr6cz6TxQRBJV1yBPoWdP_ugYyUdCM9fKZ8ql9o0D1cc2KsFS4Ms2FE6wYBma6OBy6PsCJqXTWyghqKcMePWCmaXYs4ihPolzACVV9kYwqVVYJeJkv_azg95pVgi3P8WAZCeAghY7jaYo0KSvsi37VN34Xjqwon_u9CQvU-u8g7C2FDDzzmx0EZrP08PwDvOFUO32P4zf9xxm-2OKBWjrl_RGaVrsu-yqqSkWkgv6TV9KZ8iwzjLEnabI');"></div>
+<p class="text-sm font-bold text-[#181611] dark:text-white truncate">Cold Brew Kit</p>
+<p class="text-xs text-[#8a8060]">$28.00</p>
+<button class="mt-2 w-full text-xs font-bold text-primary uppercase tracking-wide border border-primary/30 rounded py-1 hover:bg-primary hover:text-[#181611] transition-colors">Add</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer / Checkout Actions -->
+<div class="relative z-10 px-6 py-6 border-t border-[#e5e5e0] dark:border-[#332f25] bg-background-light dark:bg-background-dark shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)]">
+<div class="space-y-3 mb-6">
+<div class="flex justify-between items-center text-[#8a8060] dark:text-[#a19980] text-sm">
+<span>Subtotal</span>
+<span class="font-medium">$103.00</span>
+</div>
+<div class="flex justify-between items-center text-[#8a8060] dark:text-[#a19980] text-sm">
+<span>Shipping</span>
+<span>Calculated at checkout</span>
+</div>
+<div class="flex justify-between items-end pt-2 border-t border-dashed border-[#dcdad5] dark:border-[#4a4538]">
+<span class="text-base font-bold text-[#181611] dark:text-white">Total</span>
+<span class="text-2xl font-bold text-[#181611] dark:text-white font-display italic">$103.00</span>
+</div>
+</div>
+<button class="w-full flex items-center justify-center gap-2 bg-[#4a3b32] hover:bg-primary text-white hover:text-[#181611] dark:bg-white dark:text-[#181611] dark:hover:bg-primary font-bold py-4 rounded-lg transition-all duration-300 shadow-md group">
+<span class="uppercase tracking-widest text-sm">Proceed to Checkout</span>
+<span class="material-symbols-outlined text-lg group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<p class="text-center mt-4 text-xs text-[#8a8060] flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-sm">lock</span>
+                Secure checkout powered by Stripe
+            </p>
+</div>
+</aside>
+</body></html>
